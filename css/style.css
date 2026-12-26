@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 0;
+}
+
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+h2 {
+    color: #1e293b;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+input[type="text"] {
+    flex: 1;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+.filters {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+li span:first-of-type {
+    flex: 1;
+}
+
+.high, .medium, .low {
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.high {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.medium {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.low {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.completed span:first-of-type {
+    text-decoration: line-through;
+    color: gray;
+}
+
+li button:last-child {
+    background-color: #dc2626;
+}
+
+footer {
+    text-align: center;
+    color: gray;
+    padding: 15px;
+}
